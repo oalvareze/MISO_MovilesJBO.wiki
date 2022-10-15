@@ -1,6 +1,4 @@
-### Inception
-* [Inception](Inception)
-------------
 ### Sprints
+* [Inception](Inception)
 * [Sprints](Sprints)
 ------------
