@@ -20,3 +20,4 @@ El backlog de producto, puntos de historia de usuario, listado de tareas, diseñ
 
 ### Diseño UI
 https://www.figma.com/file/pFVVWpjZO6VdKyyg1HUa4t/UI-Mobil-Android?node-id=0%3A1
+https://www.figma.com/proto/pFVVWpjZO6VdKyyg1HUa4t/UI-Mobil-Android?node-id=15%3A28&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A3&show-proto-sidebar=1
