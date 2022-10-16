@@ -1,1 +1,4 @@
-Welcome to the MISO_MovilesJBO wiki!
+Integrantes
+Brandon Gonzalez Perez
+Óscar Fernando Álvarez
+Juan Sebastian Rivera Abreo
