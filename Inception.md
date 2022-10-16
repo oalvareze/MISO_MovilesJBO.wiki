@@ -1,5 +1,5 @@
 ### Backlog del producto
-El backlog de producto, puntos de historia de usuario, listado de tareas, diseño de UX/UI se encuentran en JIRA, proyecto  MISO_MovilesJBO, se dio acceso a ca.escobar2434@uniandes.edu.co, si se necesita adicionar permisos para alguien más nos pueden contactar:
+El backlog de producto, puntos de historia de usuario, listado de tareas, diseño de UX/UI se encuentran en JIRA, proyecto  (MISO_MovilesJBO)[https://oalvareze.atlassian.net/jira/software/projects/MM/boards/2/backlog], se dio acceso a ca.escobar2434@uniandes.edu.co, si se necesita adicionar permisos para alguien más nos pueden contactar:
 - b.gonzalezp@uniandes.edu.co
 - o.alvareze@uniandes.edu.co
 - js.riveraa1@uniandes.edu.co
