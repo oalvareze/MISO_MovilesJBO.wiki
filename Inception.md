@@ -6,7 +6,7 @@ El backlog de producto, puntos de historia de usuario, listado de tareas, diseñ
 
 ### Reuniones
 * Todos los lunes a las 6pm por slack nos reuniremos para definir las HUs o tareas a trabajar cada uno.
-* Todos los Sábados, a las 6 pm, por slack, realizaremos una reunión de revisión de desarrollos o tareas asignadas y validar los avances.
+* Todos los Viernes, a las 6 pm, por slack, realizaremos una reunión de revisión de desarrollos o tareas asignadas y validar los avances.
 * Todos los domingos, por slack, realizaremos una reunión de entrega, para finiquitar detalles.
 
 ### Reglas
