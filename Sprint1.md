@@ -9,7 +9,9 @@
 ![image](https://user-images.githubusercontent.com/98716277/198914293-2f0731b5-e0aa-409a-b346-116cfe5784ec.png)
 ### Diagrama de despliegue
 ![Diagrama en blanco - Componentes](https://user-images.githubusercontent.com/98716277/198914360-0dadaea9-8a3b-49b3-88e6-68fbb5113181.jpeg)
-
+### Diagrama de dominio
+![Diagrama en blanco - Dominio](https://user-images.githubusercontent.com/98716277/198918757-71200f61-e7c5-4f05-8484-9e23a68203bf.jpeg)
+_Solo se incluyen las clases que seran usadas en la aplicacion_
 ## Ramas
 ---
   
