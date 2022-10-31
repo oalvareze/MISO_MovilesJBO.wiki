@@ -16,14 +16,21 @@
 # Estrategia de pruebas
 ## Objetivos
 Objetivos: 
+Objetivos:
+
+Detectar defectos durante el uso de la aplicación.
+
+Validar que el código tenga un gran porcentaje en cobertura por medio de pruebas unitarias.
+
+Observar el comportamiento de los componentes que conforman la aplicación.
+
 
 * Detectar defectos durante el uso de la aplicación. 
 
 * Validar que el código tenga un gran porcentaje en cobertura por medio de pruebas unitarias. 
 
 * Observar el comportamiento de los componentes que conforman la aplicación. 
-<br>
-| Nivel       | Tipo         | Técnica                 | Objetivo                                                                                                                                                       |
-|-------------|--------------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Integración | Funcional    | Automatización de APIs  | Observar cómo interactúan las diferentes vistas de la aplicación entre sí, realizando pruebas e2e con la herramienta espresso                                  |
-| Unitaria    | Caja blanca  | Pruebas aleatorias      | Verificar el uso de pruebas unitarias en la entrega de los desarrollos al repositorio, para obtener mayor probabilidad de cubrimiento de entradas y estados.   |
+| Nivel       | Tipo        | Técnica                | Objetivo                                                                                                                                                     |
+| ----------- | ----------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Integración | Funcional   | Automatización de APIs | Observar cómo interactúan las diferentes vistas de la aplicación entre sí, realizando pruebas e2e con la herramienta espresso                                |
+| Unitaria    | Caja blanca | Pruebas aleatorias     | Verificar el uso de pruebas unitarias en la entrega de los desarrollos al repositorio, para obtener mayor probabilidad de cubrimiento de entradas y estados. |
