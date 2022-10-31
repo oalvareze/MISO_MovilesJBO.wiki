@@ -4,15 +4,7 @@
 ![image](https://user-images.githubusercontent.com/98716277/197905765-3d020309-e3a6-4747-9982-77f73626fc60.png)
 
 
-## Arquitectura
-### Diagrama de componentes
-![image](https://user-images.githubusercontent.com/98716277/198914293-2f0731b5-e0aa-409a-b346-116cfe5784ec.png)
-### Diagrama de despliegue
-![Diagrama en blanco - Componentes](https://user-images.githubusercontent.com/98716277/198914360-0dadaea9-8a3b-49b3-88e6-68fbb5113181.jpeg)
-_No se incluyen todos los comoponentes para que sea legible_
-### Diagrama de dominio
-![Diagrama en blanco - Dominio](https://user-images.githubusercontent.com/98716277/198918757-71200f61-e7c5-4f05-8484-9e23a68203bf.jpeg)
-_Solo se incluyen las clases que seran usadas en la aplicacion_
+
 ## Ramas
 ---
   
@@ -23,6 +15,15 @@ _Solo se incluyen las clases que seran usadas en la aplicacion_
 |Desarrollo   | En esta rama se integran los cambios desarrollados en cada feature. |
 |Features   | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
 
+## Arquitectura
+### Diagrama de componentes
+![image](https://user-images.githubusercontent.com/98716277/198914293-2f0731b5-e0aa-409a-b346-116cfe5784ec.png)
+### Diagrama de despliegue
+![Diagrama en blanco - Componentes](https://user-images.githubusercontent.com/98716277/198914360-0dadaea9-8a3b-49b3-88e6-68fbb5113181.jpeg)
+_No se incluyen todos los comoponentes para que sea legible_
+### Diagrama de dominio
+![Diagrama en blanco - Dominio](https://user-images.githubusercontent.com/98716277/198918757-71200f61-e7c5-4f05-8484-9e23a68203bf.jpeg)
+_Solo se incluyen las clases que seran usadas en la aplicacion_
 # Estrategia de pruebas
 ## Objetivos
 Objetivos: 
