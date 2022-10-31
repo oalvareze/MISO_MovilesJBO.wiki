@@ -17,14 +17,6 @@
 ## Objetivos
 Objetivos: 
 Objetivos:
-
-Detectar defectos durante el uso de la aplicación.
-
-Validar que el código tenga un gran porcentaje en cobertura por medio de pruebas unitarias.
-
-Observar el comportamiento de los componentes que conforman la aplicación.
-
-
 * Detectar defectos durante el uso de la aplicación. 
 
 * Validar que el código tenga un gran porcentaje en cobertura por medio de pruebas unitarias. 
