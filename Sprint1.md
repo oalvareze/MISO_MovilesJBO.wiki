@@ -3,6 +3,13 @@
 # Flujo de trabajo
 ![image](https://user-images.githubusercontent.com/98716277/197905765-3d020309-e3a6-4747-9982-77f73626fc60.png)
 
+
+## Arquitectura
+### Diagrama de componentes
+![image](https://user-images.githubusercontent.com/98716277/198914293-2f0731b5-e0aa-409a-b346-116cfe5784ec.png)
+### Diagrama de despliegue
+![Diagrama en blanco - Componentes](https://user-images.githubusercontent.com/98716277/198914360-0dadaea9-8a3b-49b3-88e6-68fbb5113181.jpeg)
+
 ## Ramas
 ---
   
