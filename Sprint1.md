@@ -12,3 +12,17 @@
 |Release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al finalizar cada sprint, aquí se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
 |Desarrollo   | En esta rama se integran los cambios desarrollados en cada feature. |
 |Features   | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
+
+# Estrategia de pruebas
+## Objetivos
+Objetivos: 
+
+* Detectar defectos durante el uso de la aplicación. 
+
+* Validar que el código tenga un gran porcentaje en cobertura por medio de pruebas unitarias. 
+
+* Observar el comportamiento de los componentes que conforman la aplicación. 
+| Nivel       | Tipo         | Técnica                 | Objetivo                                                                                                                                                       |
+|-------------|--------------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Integración | Funcional    | Automatización de APIs  | Observar cómo interactúan las diferentes vistas de la aplicación entre sí, realizando pruebas e2e con la herramienta espresso                                  |
+| Unitaria    | Caja blanca  | Pruebas aleatorias      | Verificar el uso de pruebas unitarias en la entrega de los desarrollos al repositorio, para obtener mayor probabilidad de cubrimiento de entradas y estados.   |
