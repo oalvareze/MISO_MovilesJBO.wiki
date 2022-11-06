@@ -66,6 +66,8 @@ E2E03 | Listar-Detallar album | Ver tracks | Positiva | Se ve el detalle de 2 al
 ### Resultado estrategia de pruebas
 
 Al finalizar la estrategia de pruebas propuesta aseguramos que las dos historias de usuario realizadas en este sprint, se integraron de forma correcta, no encontramos problemas técnicos y la aplicación cumple con una buena cobertura de código, minimizando los errores, dando calidad a los desarrollos y aplicación.
+#### Pruebas unitarias
+![image](https://user-images.githubusercontent.com/98716277/200201313-67880a81-6be0-47e1-b1b3-91ab7de9d933.png)
 
 #### Pruebas E2E
 
