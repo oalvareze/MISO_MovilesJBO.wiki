@@ -62,3 +62,12 @@ ID | Funcionalidad | Nombre | Tipo | Descripcion
 E2E01 | Listar-Detallar album | Filtrar albums | Positiva | Se filtran los albums por genero, luego se accede al detalle de un album
 E2E02 | Listar-Detallar album | Ver comentarios | Positiva | Se ve el detalle de 2 albums uno con comentario  y otro sin comentario
 E2E03 | Listar-Detallar album | Ver tracks | Positiva | Se ve el detalle de 2 albums uno con tracks y otro sin tracks
+
+### Resultado estrategia de pruebas
+
+#### Pruebas E2E
+
+Para este tipo de pruebas es posible que a la primera ejecución fallen debido a que la aplicación hasta ahora esta subiendo, al igual la comunicación con el servicio rest puede ser lento, si falla, por favor probar nuevamente.
+
+* **Filtrar albums**
+![image](https://user-images.githubusercontent.com/98661801/200200346-8232de47-99b6-444a-a960-42a92424e7dd.png)
