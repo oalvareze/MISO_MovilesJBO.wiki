@@ -6,3 +6,7 @@
 # Semana 3
 * [25/10/2022](https://uniandes-my.sharepoint.com/:b:/r/personal/b_gonzalezp_uniandes_edu_co/Documents/Actas%20de%20reuniones%20movil/Acta%20de%20reunion%2010-25-2022.pdf?csf=1&web=1&e=9W00ro)
 * [29/10/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/EWAaR6YsCgNHni8cx4tMCAkB86sdZoSQefpIoAZpRP-3bw?e=S2DqGl)
+# Semana 4
+* [31/10/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/ERpaXFqH9fZFsaiI4neOed8Bcrj0ittwynHo1bVn_A277w?e=Nm0sej)
+* [4/11/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/EVH9cC0icLRNvQ8iQQd0b8wB7Vpl6CBzUfyGLSmSwP5qRg?e=2WbZoP)
+* [6/11/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/EVFPqrkfkmlEutVajf3LssUBqeqbrzrklH4fyv-ubkJn1Q?e=gDM9Br)
