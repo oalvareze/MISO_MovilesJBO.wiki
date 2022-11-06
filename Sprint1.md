@@ -67,7 +67,7 @@ E2E03 | Listar-Detallar album | Ver tracks | Positiva | Se ve el detalle de 2 al
 
 #### Pruebas E2E
 
-Para este tipo de pruebas es posible que a la primera ejecución fallen debido a que la aplicación hasta ahora esta subiendo, al igual la comunicación con el servicio rest puede ser lento, si falla, por favor probar nuevamente.
+Para este tipo de pruebas es posible que a la primera ejecución falle debido a que la aplicación hasta ahora esta iniciando, al igual la comunicación con el servicio rest puede ser lento y provocar retrasos, si falla, por favor probar nuevamente.
 
 * **Filtrar albums**
 ![image](https://user-images.githubusercontent.com/98661801/200200346-8232de47-99b6-444a-a960-42a92424e7dd.png)
