@@ -69,7 +69,7 @@ Al finalizar la estrategia de pruebas propuesta aseguramos que las dos historias
 
 #### Pruebas E2E
 
-Para este tipo de pruebas es posible que a la primera ejecución falle debido a que la aplicación hasta ahora esta iniciando, al igual la comunicación con el servicio rest puede ser lento y provocar retrasos, si falla, por favor probar nuevamente.
+Para este tipo de pruebas es posible que a la primera ejecución falle debido a que la aplicación hasta ahora esta iniciando, al igual la comunicación con el servicio rest puede ser lento y provocar retrasos, **si falla**, **_por favor probar nuevamente_**.
 
 * **Filtrar albums**
 ![image](https://user-images.githubusercontent.com/98661801/200200346-8232de47-99b6-444a-a960-42a92424e7dd.png)
