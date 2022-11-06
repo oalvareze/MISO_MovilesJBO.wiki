@@ -38,3 +38,16 @@ Objetivos:
 | ----------- | ----------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Integración | Funcional   | Automatización de APIs | Observar cómo interactúan las diferentes vistas de la aplicación entre sí, realizando pruebas e2e con la herramienta espresso                                |
 | Unitaria    | Caja blanca | Pruebas aleatorias     | Verificar el uso de pruebas unitarias en la entrega de los desarrollos al repositorio, para obtener mayor probabilidad de cubrimiento de entradas y estados. |
+
+
+# Escenario de Pruebas
+## Pruebas unitarias
+Se realizaron las pruebas unitarias sobre los viewmodel de listar (AlbumListViewModel.kt) y detalle (AlbumDetailViewModel.kt) para esto se utiliza la libreria mockK que permite imitar clases y realizar pruebas, en este causo se usa para imitar la clase AlbumRepository.kt para no hacer peticiones al backend
+| ID   | Funcionalidad  | Nombre                       | Tipo     | Descripcion                                                                                  |
+| ---- | -------------- | ---------------------------- | -------- | -------------------------------------------------------------------------------------------- |
+| LA01 | Listar Albums  | Obtener  un album            | Positiva | Llena la lista de albums y verifica que el primer album tiene un nombre asigando             |
+| LA02 | Listar Albums  | Obtener el numero de generos | Positiva | Llena una lista de albums con 2 generos diferentes y verifica que se crearon esos generos    |
+| LA03 | Listar Albums  | Listar Albums                | Positiva | Llena una lista de albums y filtra la lista dado un genero                                   |
+| LA04 | Listar Albums  | Error al listar              | Negativa | Se retorna un error y verifica que la lista esta vacia                                       |
+| DA01 | Detallar album | Obtener un album             | Positiva | Se crea un album y verifica que tiene un nombre asignado, con comentarios y tracks asociados |
+| DA02 | Detallar album | Error al obtener un album    | Negativa | Se retorna un error y verifica que el album es nulo                                          |
