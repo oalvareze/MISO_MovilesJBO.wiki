@@ -52,6 +52,18 @@ Se realizaron las pruebas unitarias sobre los viewmodel de listar (AlbumListView
 | DA01 | Detallar album | Obtener un album             | Positiva | Se crea un album y verifica que tiene un nombre asignado, con comentarios y tracks asociados |
 | DA02 | Detallar album | Error al obtener un album    | Negativa | Se retorna un error y verifica que el album es nulo                                          |
 
+## Pruebas E2E
+Se realiza uso de la herramienta espresso para realizar las pruebas e2e.
+
+
+
+ID | Funcionalidad | Nombre | Tipo | Descripcion
+-- | -- | -- | -- | --
+E2E01 | Listar-Detallar album | Filtrar albums | Positiva | Se filtran los albums por genero, luego se accede al detalle de un album
+E2E02 | Listar-Detallar album | Ver comentarios | Positiva | Se ve el detalle de 2 albums uno con comentario  y otro sin comentario
+E2E03 | Listar-Detallar album | Ver tracks | Positiva | Se ve el detalle de 2 albums uno con tracks y otro sin tracks
+
+
 ### Resultados de la estrategia de pruebas.
 
 Para cada una de las Historias de usuario se realizarón una prueba unitaria y una prueba de integración.
