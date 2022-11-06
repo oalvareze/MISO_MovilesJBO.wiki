@@ -51,3 +51,7 @@ Se realizaron las pruebas unitarias sobre los viewmodel de listar (AlbumListView
 | LA04 | Listar Albums  | Error al listar              | Negativa | Se retorna un error y verifica que la lista esta vacia                                       |
 | DA01 | Detallar album | Obtener un album             | Positiva | Se crea un album y verifica que tiene un nombre asignado, con comentarios y tracks asociados |
 | DA02 | Detallar album | Error al obtener un album    | Negativa | Se retorna un error y verifica que el album es nulo                                          |
+
+### Resultados de la estrategia de pruebas.
+
+Para cada una de las Historias de usuario se realizarón una prueba unitaria y una prueba de integración.
