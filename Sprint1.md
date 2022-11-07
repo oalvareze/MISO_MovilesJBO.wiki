@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/98789252/196051265-9d7c1745-404a-4096-aca5-49cc143b1478.png)
+![image](https://user-images.githubusercontent.com/98716277/200214270-ae761dc4-d900-4399-b74b-8fa25a2aa85d.png)
+![image](https://user-images.githubusercontent.com/98716277/200214347-1b5b1bf9-f980-4a47-b77b-963591ff5d4b.png)
 
 # Flujo de trabajo
 ![image](https://user-images.githubusercontent.com/98716277/197905765-3d020309-e3a6-4747-9982-77f73626fc60.png)
