@@ -72,6 +72,8 @@ Al finalizar la estrategia de pruebas propuesta aseguramos que las dos historias
 
 #### Pruebas E2E
 
-Para este tipo de pruebas es posible que a la primera ejecución falle debido a que la aplicación hasta ahora esta iniciando, al igual la comunicación con el servicio rest puede ser lento y provocar retrasos, **si falla**, **_por favor probar nuevamente_**.
+Para este tipo de pruebas es posible que a la primera ejecución falle debido a que la aplicación hasta ahora esta iniciando, al igual la comunicación con el servicio rest puede ser lento, **si falla**, **_por favor probar nuevamente_**, para solucionar esto en proximas entregas se pueden utilizar DAO para guardar la informacion y no tener que realizar peticiones al servicio web todo el tiempo.
 
 ![image](https://user-images.githubusercontent.com/98716277/200201817-43610cd8-e9ac-4b8d-9c5d-7befd482c8cf.png)
+
+
