@@ -18,7 +18,7 @@
 
 ## Arquitectura
 ### Diagrama de componentes
-![image](https://user-images.githubusercontent.com/98716277/198914293-2f0731b5-e0aa-409a-b346-116cfe5784ec.png)
+![Diagrama en blanco - Despliegue (1)](https://user-images.githubusercontent.com/98716277/200216415-ff011fd1-a487-467b-a783-f63fc87c15b5.jpeg)
 ### Diagrama de despliegue
 ![Diagrama en blanco - Componentes](https://user-images.githubusercontent.com/98716277/198914360-0dadaea9-8a3b-49b3-88e6-68fbb5113181.jpeg)
 _No se incluyen todos los comoponentes para que sea legible_
