@@ -11,4 +11,4 @@
 | - Comunicar los problemas, inconvenientes a tiempo. | - Utilizar los canales de comunicación para informar. |
 
 ## Retrospectiva Sprint 1
-![Copy of G5 - EX20MT2DA-Starfish (1)](https://user-images.githubusercontent.com/98716277/201526044-9de01584-4bf8-4775-9c3b-bd9b0a9b4ca1.jpg)
+![Copy of G5 - EX20MT2DA-Starfish (2)](https://user-images.githubusercontent.com/98716277/201526121-d561d192-8286-4886-89cc-b1f95a26efec.jpg)
