@@ -12,3 +12,7 @@
 
 ## Retrospectiva Sprint 1
 ![Copy of G5 - EX20MT2DA-Starfish (2)](https://user-images.githubusercontent.com/98716277/201526121-d561d192-8286-4886-89cc-b1f95a26efec.jpg)
+
+### Burndown chart
+![image](https://user-images.githubusercontent.com/98716277/201526852-67857cfe-1251-4a79-9166-056506a959e0.png)
+Este grafico es generado por jira, la fecha definida para el cierre del sprint era para el dia 6 de noviembre sin embargo se decidio cerrar de el dia que se recibiera la calificacion, con respecto al comportamiento se observa que no se acerca a la tasa de evolucion ideal esto es debido a que se definio como terminado una historia de usuario cuando tenga ambas pruebas e2e y unitaria terminada y en funcionamiento, por lo que primero se tuvo que terminar el diseño e integracion de ambas historias para hacer las pruebas de ahi se explica el porque los puntos de historia de usario totales bajan a 0 el mismo dia, posteriormente el pico que se tiene es debido a que uno de las historias de usuario fue movida de la columna de terminada por error.
