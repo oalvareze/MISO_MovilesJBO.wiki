@@ -28,6 +28,8 @@
 ![Diagrama en blanco - Dominio](https://user-images.githubusercontent.com/98716277/198918757-71200f61-e7c5-4f05-8484-9e23a68203bf.jpeg)
 ###### _Solo se incluyen las clases que serán usadas en la aplicación_
 
+
+
 ## Estrategia de pruebas
 
 ### Objetivos
