@@ -10,3 +10,6 @@
 * [31/10/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/ERpaXFqH9fZFsaiI4neOed8Bcrj0ittwynHo1bVn_A277w?e=Nm0sej)
 * [4/11/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/EVH9cC0icLRNvQ8iQQd0b8wB7Vpl6CBzUfyGLSmSwP5qRg?e=2WbZoP)
 * [6/11/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/EVFPqrkfkmlEutVajf3LssUBqeqbrzrklH4fyv-ubkJn1Q?e=gDM9Br)
+# Semana 5
+* [7/11/2022]()
+* [12/11/2022]()
