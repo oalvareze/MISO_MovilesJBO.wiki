@@ -28,7 +28,25 @@
 ![Diagrama en blanco - Dominio](https://user-images.githubusercontent.com/98716277/198918757-71200f61-e7c5-4f05-8484-9e23a68203bf.jpeg)
 ###### _Solo se incluyen las clases que serán usadas en la aplicación_
 
+### Optimizaciones realizadas
+Las implementaciones realizadas en nuestro código se pueden dividir en mejorar la calidad de código y utilizar mejores practicas en el desarrollo.
 
+#### Mejora en la calidad del código
+Utilizando la herramienta [SonarLint](https://www.excentia.es/que-es-sonarlint-y-como-mejora-calidad-codigo#:~:text=SonarLint%20es%20una%20extensi%C3%B3n%20IDE,seguridad%20mientras%20escribes%20el%20c%C3%B3digo.) hemos realizado mejoras:
+* Eliminación de código redundante.
+* Eliminación de variables e importaciones no utilizadas.
+* Corrección de bug de bajo, medio y alto nivel.
+
+#### Mejores practicas
+Utilizando lo aprendido en los codeLab hemos implementado el manejo de corrutinas y manejo de cache, por ejemplo:
+En los servicios de consumo hemos implementado Corrutinas:
+** Servicio consumo de albumes sin corrutinas** 
+![image](https://user-images.githubusercontent.com/98661801/202751631-e2bea5a4-60be-4450-bc70-320193994ef5.png)
+** Servicio consumo de albumes con corrutinas** 
+![image](https://user-images.githubusercontent.com/98661801/202752015-2ceb8980-0107-4ec5-97d6-449e1b2320c5.png)
+
+Hemos implementado la cache para los datos detalle de album:
+![image](https://user-images.githubusercontent.com/98661801/202752257-de6fa80f-e83f-43ee-9fdd-52e8e3a66b69.png)
 
 ## Estrategia de pruebas
 
