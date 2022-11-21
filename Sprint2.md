@@ -98,16 +98,16 @@ E2E07 | Crear coleccionista | Crear album con campos vacios | Negativa | Se inte
 E2E08 | Crear coleccionista | Crear Album con url invalida | Negativa | Se intenta crear un album con una url no valida
 E2E09 | Crear coleccionista | Crear Album confecha invalida | Negativa | Se intenta crear un album con fechas invalidas
 E2E10 | Crear coleccionista | Crear album | Positiva | Se crea un album
-Resultados
-![image](https://user-images.githubusercontent.com/98716277/202963548-e761ef58-6638-44a5-a9fb-87e72ad4e918.png)
 
 Para la ejecucion de las pruebas e2e se recomienda utilizar un dispositvo pixel 2  o con unas dimensiones mayores a H: 145.7 mm (5.74 in) W: 69.7 mm (2.74 in)  debido a que las pruebas de crear album pueden fallar
 
+Resultados
+![image](https://user-images.githubusercontent.com/98716277/202963548-e761ef58-6638-44a5-a9fb-87e72ad4e918.png)
 
-
-
-
-
+## Grafica de recursos 
+![image](https://user-images.githubusercontent.com/98716277/202967902-3d1d894b-ea0d-43aa-8ce2-f1855b184e8c.png)
+Se puede observar la grafica de perfilamiente para un dispositivo samsung galaxy A50 para la grabacion de este perfilamiento se subieron 2 archivos y se cargan 5 albums de la base de datos gracias al guardado del cache la cpu no tiene que realizar mucho trabajo sin embargo se observa que la memora aumenta debido a que se cargan todas las imagenes lo que influye en el uso de esta
+![image](https://user-images.githubusercontent.com/98716277/202968556-53ce3be9-2a88-4837-bc58-40e2321c29d3.png)
 
 
 
