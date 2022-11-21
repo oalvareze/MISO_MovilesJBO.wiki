@@ -7,6 +7,8 @@
 ## Flujo de trabajo
 ![image](https://user-images.githubusercontent.com/98716277/197905765-3d020309-e3a6-4747-9982-77f73626fc60.png)
 
+[Reflexion-Burndownchart](https://github.com/oalvareze/MISO_MovilesJBO/wiki/Retrospectiva#reflexion)
+
 ### Ramas
 ---  
 |Nombre rama   |Propósito   |
