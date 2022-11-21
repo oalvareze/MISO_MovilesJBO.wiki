@@ -62,3 +62,94 @@ Hemos implementado la cache para los datos detalle de album:
 
 
 ### Escenario de Pruebas
+### E2E
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+ID | Funcionalidad | Nombre | Tipo | Descripcion
+-- | -- | -- | -- | --
+E2E01 | Listar-Detallar album | Filtrar albums | Positiva | Se filtran los albums por genero, luego   se accede al detalle de un album
+E2E02 | Listar-Detallar album | Ver comentarios | Positiva | Se ve el detalle de 2 albums uno con   comentario  y otro sin comentario
+E2E03 | Listar-Detallar album | Ver tracks | Positiva | Se ve el detalle de 2 albums uno con   tracks y otro sin tracks
+E2E04 | Listar coleccionista | Listar coleccionista | Positiva | Se verifica se lista correctamente los coleccioniosta
+E2E05 | Buscar el nombre de un coleccionista | Listar coleccionista | Positiva | Se utiliza la barra de busqueda para buscar a un coleccionista   determinado
+E2E06 | Detallar coleccionista | Ver el detalla de un coleccionista | Positiva | Se ve los detalle de un coleccionista especifico
+E2E07 | Detallar coleccionista | Ver el detalla de un coleccionista y validar su artista favorito | Positiva | Se muestran cuales son los artistas favorito de un coleccionista
+E2E08 | Detallar coleccionista | Ver el detalla de un coleccionista y validar el precio de su album | Positiva | Se ve los albums de un coleccionista especifico
+E2E09 | Crear coleccionista | Crear album con campos vacios | Negativa | Se intenta crear un album con campos vacios
+E2E10 | Crear coleccionista | Crear Album con url invalida | Negativa | Se intenta crear un album con una url no valida
+E2E11 | Crear coleccionista | Crear Album confecha invalida | Negativa | Se intenta crear un album con fechas invalidas
+E2E12 | Crear coleccionista | Crear album | Positiva | Se crea un album
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
