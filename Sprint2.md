@@ -43,6 +43,7 @@ En los servicios de consumo hemos implementado Corrutinas:
 ** Servicio consumo de albumes sin corrutinas** 
 ![image](https://user-images.githubusercontent.com/98661801/202751631-e2bea5a4-60be-4450-bc70-320193994ef5.png)
 de igual manera se hace optimizaciones en el codigo para reducir el uso de la memoria como se observa en la siguiente imagen 
+<br>
 ![image](https://user-images.githubusercontent.com/98716277/202957131-f1d5b6d4-1c42-477f-9877-4ee082b1d7e2.png)
 
 ** Servicio consumo de albumes con corrutinas** 
@@ -50,6 +51,9 @@ de igual manera se hace optimizaciones en el codigo para reducir el uso de la me
 
 Hemos implementado la cache para los datos detalle de album, y de los coleccionistas:
 ![image](https://user-images.githubusercontent.com/98661801/202752257-de6fa80f-e83f-43ee-9fdd-52e8e3a66b69.png)
+Para las imagenes:
+![image](https://user-images.githubusercontent.com/98716277/202966265-ea4a95a3-ff52-4e7f-bd33-2757231cb2a0.png)
+
 
 ## Estrategia de pruebas
 
