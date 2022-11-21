@@ -92,6 +92,8 @@ E2E10 | Crear coleccionista | Crear Album con url invalida | Negativa | Se inten
 E2E11 | Crear coleccionista | Crear Album confecha invalida | Negativa | Se intenta crear un album con fechas invalidas
 E2E12 | Crear coleccionista | Crear album | Positiva | Se crea un album
 
+Para la ejecucion de las pruebas e2e se recomienda utilizar un dispositvo pixel 2  o con unas dimensiones mayores a H: 145.7 mm (5.74 in) W: 69.7 mm (2.74 in)  debido a que las pruebas de crear album pueden fallar
+
 
 
 
