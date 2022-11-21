@@ -42,6 +42,9 @@ Utilizando lo aprendido en los codeLab hemos implementado el manejo de corrutina
 En los servicios de consumo hemos implementado Corrutinas:
 ** Servicio consumo de albumes sin corrutinas** 
 ![image](https://user-images.githubusercontent.com/98661801/202751631-e2bea5a4-60be-4450-bc70-320193994ef5.png)
+de igual manera se hace optimizaciones en el codigo para reducir el uso de la memoria como se observa en la siguiente imagen 
+![image](https://user-images.githubusercontent.com/98716277/202957131-f1d5b6d4-1c42-477f-9877-4ee082b1d7e2.png)
+
 ** Servicio consumo de albumes con corrutinas** 
 ![image](https://user-images.githubusercontent.com/98661801/202752015-2ceb8980-0107-4ec5-97d6-449e1b2320c5.png)
 
