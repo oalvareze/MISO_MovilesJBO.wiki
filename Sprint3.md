@@ -69,10 +69,10 @@ Para las imagenes:
 | Nivel       | Tipo        | Técnica                | Objetivo                                                                                                                                                     |
 | ----------- | ----------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Integración | Funcional   | Automatización de APIs | Observar cómo interactúan las diferentes vistas de la aplicación entre sí, realizando pruebas e2e con la herramienta espresso                                |
-
+| Humo | Estres | | Observa como se comparta la aplicación con pruebas aleatorias utilizando la herramienta Monkeys|
 
 ### Escenario de Pruebas
-### E2E
+#### E2E
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -99,3 +99,10 @@ E2E07 | Crear artista | Crear artista con fecha invalida | Negativa | Se intenta
 E2E08 | Crear artista | Crear artista | Positiva | Se crea un artista
 
 **Nota**: _Para la ejecución de las pruebas e2e se recomienda utilizar un dispositvo pixel 2  o con unas dimensiones mayores a H: 145.7 mm (5.74 in) W: 69.7 mm (2.74 in)  debido a que las pruebas de crear album pueden fallar_
+
+#### Pruebas con Monkeys
+Se utilizo el siguiente comando para ejecutar las pruebas:
+
+`./adb shell monkey --throttle 200 -p com.example.vinilos -v 1000`
+
+[Ver resultado](https://uniandes-my.sharepoint.com/:i:/r/personal/js_riveraa1_uniandes_edu_co/Documents/Monkeys-Moviles/[MonkeyTest_2611.gif](https://uniandes-my.sharepoint.com/:i:/r/personal/js_riveraa1_uniandes_edu_co/Documents/Monkeys-Moviles/MonkeyTest_2611.gif?csf=1&web=1&e=VT7BIm)?csf=1&web=1&e=VT7BIm)
