@@ -1,7 +1,7 @@
 ![image](https://user-images.githubusercontent.com/98789252/196051291-b53d8033-09b2-4fa9-a15a-f06b3c3673eb.png)
 
 ### Tablero
-![image](https://user-images.githubusercontent.com/98661801/201525399-dd4bd455-c72d-4779-8473-21736339e1aa.png)
+![image](https://user-images.githubusercontent.com/98661801/204105611-62516080-3604-4e90-b57f-d215050c4114.png)
 ----
 ## Flujo de trabajo
 ![image](https://user-images.githubusercontent.com/98716277/197905765-3d020309-e3a6-4747-9982-77f73626fc60.png)
@@ -87,30 +87,15 @@ href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 
-ID | Funcionalidad | Nombre | Tipo | Descripcion
+ID | Funcionalidad | Nombre | Tipo | Descripción
 -- | -- | -- | -- | --
-E2E01 | Listar-Detallar album | Filtrar albums | Positiva | Se filtran los albums por genero, luego   se accede al detalle de un album
-E2E02 | Listar coleccionista | Listar coleccionista | Positiva | Se verifica se lista correctamente los coleccioniosta
-E2E03 | Buscar el nombre de un coleccionista | Listar coleccionista | Positiva | Se utiliza la barra de busqueda para buscar a un coleccionista   determinado
-E2E04 | Detallar coleccionista | Ver el detalla de un coleccionista | Positiva | Se ve los detalle de un coleccionista especifico
-E2E05 | Detallar coleccionista | Ver el detalla de un coleccionista y validar su artista favorito | Positiva | Se muestran cuales son los artistas favorito de un coleccionista
-E2E06 | Detallar coleccionista | Ver el detalla de un coleccionista y validar el precio de su album | Positiva | Se ve los albums de un coleccionista especifico
-E2E07 | Crear coleccionista | Crear album con campos vacios | Negativa | Se intenta crear un album con campos vacios
-E2E08 | Crear coleccionista | Crear Album con url invalida | Negativa | Se intenta crear un album con una url no valida
-E2E09 | Crear coleccionista | Crear Album confecha invalida | Negativa | Se intenta crear un album con fechas invalidas
-E2E10 | Crear coleccionista | Crear album | Positiva | Se crea un album
+E2E01 | Listar-Detallar artista | Filtrar artista | Positiva | Se filtran los artistas por nombre, luego   se accede al detalle de un artista
+E2E02 | Listar artista | Listar artistas | Positiva | Se verifica se lista correctamente los artistas
+E2E03 | Buscar el nombre de un artista | Listar artista | Positiva | Se utiliza la barra de busqueda para buscar a un artista determinado
+E2E04 | Detallar artista | Ver el detalla de un artista | Positiva | Se ve los detalle de un artista especifico
+E2E05 | Crear artista | Crear artista con campos vacíos | Negativa | Se intenta crear un artista con campos vacíos
+E2E06 | Crear artista | Crear artista con url invalida | Negativa | Se intenta crear un artista con una url no valida
+E2E07 | Crear artista | Crear artista con fecha invalida | Negativa | Se intenta crear un artista con fechas invalidas
+E2E08 | Crear artista | Crear artista | Positiva | Se crea un artista
 
-Para la ejecucion de las pruebas e2e se recomienda utilizar un dispositvo pixel 2  o con unas dimensiones mayores a H: 145.7 mm (5.74 in) W: 69.7 mm (2.74 in)  debido a que las pruebas de crear album pueden fallar
-
-Resultados
-![image](https://user-images.githubusercontent.com/98716277/202963548-e761ef58-6638-44a5-a9fb-87e72ad4e918.png)
-
-## Grafica de recursos 
-![image](https://user-images.githubusercontent.com/98716277/202967902-3d1d894b-ea0d-43aa-8ce2-f1855b184e8c.png)
-Se puede observar la grafica de perfilamiente para un dispositivo samsung galaxy A50 para la grabacion de este perfilamiento se subieron 2 archivos y se cargan 5 albums de la base de datos gracias al guardado del cache la cpu no tiene que realizar mucho trabajo sin embargo se observa que la memora aumenta debido a que se cargan todas las imagenes lo que influye en el uso de esta
-![image](https://user-images.githubusercontent.com/98716277/202968556-53ce3be9-2a88-4837-bc58-40e2321c29d3.png)
-
-
-
-
-
+Para la ejecución de las pruebas e2e se recomienda utilizar un dispositvo pixel 2  o con unas dimensiones mayores a H: 145.7 mm (5.74 in) W: 69.7 mm (2.74 in)  debido a que las pruebas de crear album pueden fallar
