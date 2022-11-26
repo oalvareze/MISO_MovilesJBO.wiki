@@ -105,4 +105,4 @@ Se utilizo el siguiente comando para ejecutar las pruebas:
 
 `./adb shell monkey --throttle 200 -p com.example.vinilos -v 1000`
 
-[Ver resultado](https://uniandes-my.sharepoint.com/:i:/r/personal/js_riveraa1_uniandes_edu_co/Documents/Monkeys-Moviles/[MonkeyTest_2611.gif](https://uniandes-my.sharepoint.com/:i:/r/personal/js_riveraa1_uniandes_edu_co/Documents/Monkeys-Moviles/MonkeyTest_2611.gif?csf=1&web=1&e=VT7BIm)?csf=1&web=1&e=VT7BIm)
+[Ver resultado](https://uniandes-my.sharepoint.com/:i:/r/personal/js_riveraa1_uniandes_edu_co/Documents/Monkeys-Moviles/MonkeyTest_2611.gif?csf=1&web=1&e=wStwnk)?csf=1&web=1&e=wStwnk)
