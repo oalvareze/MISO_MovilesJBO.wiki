@@ -91,11 +91,11 @@ ID | Funcionalidad | Nombre | Tipo | Descripción
 -- | -- | -- | -- | --
 E2E01 | Listar-Detallar artista | Filtrar artista | Positiva | Se filtran los artistas por nombre, luego   se accede al detalle de un artista
 E2E02 | Listar artista | Listar artistas | Positiva | Se verifica se lista correctamente los artistas
-E2E03 | Buscar el nombre de un artista | Listar artista | Positiva | Se utiliza la barra de busqueda para buscar a un artista determinado
+E2E03 | Buscar el nombre de un artista | Listar artista | Positiva | Se utiliza la barra de búsqueda para buscar a un artista determinado
 E2E04 | Detallar artista | Ver el detalla de un artista | Positiva | Se ve los detalle de un artista especifico
 E2E05 | Crear artista | Crear artista con campos vacíos | Negativa | Se intenta crear un artista con campos vacíos
 E2E06 | Crear artista | Crear artista con url invalida | Negativa | Se intenta crear un artista con una url no valida
 E2E07 | Crear artista | Crear artista con fecha invalida | Negativa | Se intenta crear un artista con fechas invalidas
 E2E08 | Crear artista | Crear artista | Positiva | Se crea un artista
 
-Para la ejecución de las pruebas e2e se recomienda utilizar un dispositvo pixel 2  o con unas dimensiones mayores a H: 145.7 mm (5.74 in) W: 69.7 mm (2.74 in)  debido a que las pruebas de crear album pueden fallar
+**Nota**: _Para la ejecución de las pruebas e2e se recomienda utilizar un dispositvo pixel 2  o con unas dimensiones mayores a H: 145.7 mm (5.74 in) W: 69.7 mm (2.74 in)  debido a que las pruebas de crear album pueden fallar_
