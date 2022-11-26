@@ -10,6 +10,8 @@
 | - Organizar mejor el tiempo de trabajo durante la semana. | - Definir fecha de entregas internas del equipo. |
 | - Comunicar los problemas, inconvenientes a tiempo. | - Utilizar los canales de comunicación para informar. |
 
+___
+
 ## Retrospectiva Sprint 1
 ![Copy of G5 - EX20MT2DA-Starfish (2)](https://user-images.githubusercontent.com/98716277/201526121-d561d192-8286-4886-89cc-b1f95a26efec.jpg)
 
