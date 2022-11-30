@@ -111,3 +111,10 @@ Prueba corta:
 https://user-images.githubusercontent.com/98661801/204109937-6e6cfaf8-d697-4974-8a51-0be8c5a6b2cc.mp4
 
 [Ver prueba completa](https://uniandes-my.sharepoint.com/:i:/r/personal/js_riveraa1_uniandes_edu_co/Documents/Monkeys-Moviles/MonkeyShortExample.gif?csf=1&web=1&e=cNybSu)
+
+### Perfilamiento
+Realizamos revisión de micro mejoras para tratar de aumentar la calidad de la aplicación
+En la siguiente imagen podemos ver el nombre del _fragment_ _AlbumCollectorFragment_, este fragment fue llamado al validar los albumnes del coleccionista, al validar la herramienta Profile de Android Studio nos percatamos que este fragment nunca se destruye, al devolvernos por las diferentes vistas de la aplicación el fragment seguia apareciendo dentro de los procesos, consumiendo memoria y CPU sin necesidad
+
+![image](https://user-images.githubusercontent.com/98661801/204925680-3550cf0c-57ab-4efd-a3bc-cfc90835af95.png)
+
