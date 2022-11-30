@@ -57,6 +57,8 @@ Hemos implementado la cache para los datos detalle de album, y de los coleccioni
 Para las imagenes:
 ![image](https://user-images.githubusercontent.com/98716277/202966265-ea4a95a3-ff52-4e7f-bd33-2757231cb2a0.png)
 
+## Accesabilidad
+![image](https://user-images.githubusercontent.com/98716277/204924640-ed231818-597d-4a96-8afc-f882a71477a3.png)
 
 ## Estrategia de pruebas
 
