@@ -111,7 +111,9 @@ E2E08 | Crear artista | Crear artista | Positiva | Se crea un artista
 #### Pruebas con Monkeys
 Se utilizo el siguiente comando para ejecutar las pruebas:
 
-`./adb shell monkey --throttle 200 -p com.example.vinilos -v 1000`
+```bat
+./adb shell monkey --throttle 200 -p com.example.vinilos -v 1000
+```
 
 Prueba corta:
 https://user-images.githubusercontent.com/98661801/204109937-6e6cfaf8-d697-4974-8a51-0be8c5a6b2cc.mp4
