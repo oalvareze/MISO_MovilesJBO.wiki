@@ -143,3 +143,10 @@ ____
   2. Accesibilidad.
   3. Buscar TalkBack.
   4. Tocar Activar o deslizar a Encendido.
+
+  Así mismo para mejorar la disponibilidad de los lectores de aplicación se ha utilizado el atributo `android:hint` que permite agregar texto que brinde ejemplo de que información se espera en el campo de texto.
+  ```xml
+  android:hint="@string/buscador"
+  ```
+
+* La aplicación utiliza **señales o iconos** para favorecer a los usuarios daltónicos.
