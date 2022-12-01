@@ -118,9 +118,26 @@ https://user-images.githubusercontent.com/98661801/204109937-6e6cfaf8-d697-4974-
 
 [Ver prueba completa](https://uniandes-my.sharepoint.com/:i:/r/personal/js_riveraa1_uniandes_edu_co/Documents/Monkeys-Moviles/MonkeyShortExample.gif?csf=1&web=1&e=cNybSu)
 
-### Perfilamiento
+____
+
+## Perfilamiento
 Realizamos revisión de micro mejoras para tratar de aumentar la calidad de la aplicación
 En la siguiente imagen podemos ver el nombre del _fragment_ _AlbumCollectorFragment_, este fragment fue llamado al validar los albumnes del coleccionista, al validar la herramienta Profile de Android Studio nos percatamos que este fragment nunca se destruye, al devolvernos por las diferentes vistas de la aplicación el fragment seguia apareciendo dentro de los procesos, consumiendo memoria y CPU sin necesidad
 
 ![image](https://user-images.githubusercontent.com/98661801/204925680-3550cf0c-57ab-4efd-a3bc-cfc90835af95.png)
 
+____
+
+## Accesibilidad
+
+### Analisis de accesibilidad
+### Buenas practicas de accesibilidad
+* La aplicación Vinilos Music ha implementando **Lectores de pantalla** para mitigar las barreras que le impiden a un usuario con problemas de visión interactuar con la app y poder entender el contenido presentado. Para lograr lo anterior se ha agregado a cada _boton_, _textView_, _spinner_, una descripción significativa, con el siguiente atributo en el elemento grafico:
+  ```xml
+  android:contentDescription="@string/artist_rv_list"
+  ```
+  Apoyados de la herramienta TalkBack del paquete de ayuda de accesibilidad de Google, se logra un excelente complemento. Para activar _TalkBack_ es necesario ir a:
+  1. Configuración.
+  2. Accesibilidad.
+  3. Buscar TalkBack.
+  4. Tocar Activar o deslizar a Encendido.
