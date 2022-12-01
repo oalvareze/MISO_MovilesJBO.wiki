@@ -58,7 +58,9 @@ Para las imagenes:
 ![image](https://user-images.githubusercontent.com/98716277/202966265-ea4a95a3-ff52-4e7f-bd33-2757231cb2a0.png)
 
 ## Accesabilidad
+Para las pruebas de accesibilidad se utilizo la herramienta de android lint y la aplicacion test de [accesibilidad](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=es&gl=US)
 ![image](https://user-images.githubusercontent.com/98716277/204924640-ed231818-597d-4a96-8afc-f882a71477a3.png)
+[Informe de accesibilidad](https://uniandes-my.sharepoint.com/:p:/g/personal/b_gonzalezp_uniandes_edu_co/EQJ0_A413V5Aujj4QcS2gNgBK6t1j8BC_D0VRpUNFVuBig?e=n7a9Vl)
 
 ## Estrategia de pruebas
 
