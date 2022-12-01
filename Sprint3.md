@@ -150,3 +150,4 @@ ____
   ```
 
 * La aplicación utiliza **señales o iconos** para favorecer a los usuarios daltónicos.
+* La aplicación utiliza en la mayoría de sus componentes un tamaño mayor al recomendado en la página de [android developers (48dp x 48dp)](https://developer.android.com/guide/topics/ui/accessibility/apps#large-controls).
