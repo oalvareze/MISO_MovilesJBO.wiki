@@ -63,7 +63,13 @@ Para las imagenes:
 
 
 ![image](https://user-images.githubusercontent.com/98716277/204924640-ed231818-597d-4a96-8afc-f882a71477a3.png)<br>
-_Las advertencias mostradas son principalmente la falta de descripcion de algunas imagenes_<br>
+_Las advertencias mostradas son principalmente la falta de descripcion de algunas imagenes y que algunos widgets eran inaccesibles por medio de un teclado para solucionar esto se agrego el atributo "focusable" asignandoles el valor de true_<br>
+## Test de accesibilidad
+Utilizando la aplicacion dea accesibilidad encontramos los siguientes errores:
+* El radio del contraste del texto en algunos componentes era menor a 4.50:1
+* Algunos componentes no tenian una altura minima de 48dp
+* No todos los recyclerviews tenian descripcion
+* Los elementos que se listaban en la vista para asociar albums no podian ser diferenciados correctamente por la funcion de talkback
 [Informe de accesibilidad](https://uniandes-my.sharepoint.com/:p:/g/personal/b_gonzalezp_uniandes_edu_co/EQJ0_A413V5Aujj4QcS2gNgBK6t1j8BC_D0VRpUNFVuBig?e=n7a9Vl)
 
 ## Estrategia de pruebas
