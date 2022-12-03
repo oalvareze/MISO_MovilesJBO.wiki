@@ -57,20 +57,6 @@ Hemos implementado la cache para los datos detalle de album, y de los coleccioni
 Para las imagenes:
 ![image](https://user-images.githubusercontent.com/98716277/202966265-ea4a95a3-ff52-4e7f-bd33-2757231cb2a0.png)
 
-## Accesabilidad
-* Se implementa internacionalizacion para el idioma español e ingles
-* Para las pruebas de accesibilidad se utilizo la herramienta de android lint y la aplicacion test de [accesibilidad](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=es&gl=US)<br>
-
-
-![image](https://user-images.githubusercontent.com/98716277/204924640-ed231818-597d-4a96-8afc-f882a71477a3.png)<br>
-_Las advertencias mostradas son principalmente la falta de descripcion de algunas imagenes y que algunos widgets eran inaccesibles por medio de un teclado para solucionar esto se agrego el atributo "focusable" asignandoles el valor de true_<br>
-## Test de accesibilidad
-Utilizando la aplicacion dea accesibilidad encontramos los siguientes errores:
-* El radio del contraste del texto en algunos componentes era menor a 4.50:1
-* Algunos componentes no tenian una altura minima de 48dp
-* No todos los recyclerviews tenian descripcion
-* Los elementos que se listaban en la vista para asociar albums no podian ser diferenciados correctamente por la funcion de talkback
-[Informe de accesibilidad](https://uniandes-my.sharepoint.com/:p:/g/personal/b_gonzalezp_uniandes_edu_co/EQJ0_A413V5Aujj4QcS2gNgBK6t1j8BC_D0VRpUNFVuBig?e=n7a9Vl)
 
 ## Estrategia de pruebas
 
@@ -157,3 +143,18 @@ ____
 
 * La aplicación utiliza **señales o iconos** para favorecer a los usuarios daltónicos.
 * La aplicación utiliza en la mayoría de sus componentes un tamaño mayor al recomendado en la página de [android developers (48dp x 48dp)](https://developer.android.com/guide/topics/ui/accessibility/apps#large-controls).
+* Se implementa internacionalizacion para el idioma español e ingles
+
+* Se utiliza android lint para solucionar posibles problemas de accesibilidad
+![image](https://user-images.githubusercontent.com/98716277/204924640-ed231818-597d-4a96-8afc-f882a71477a3.png)<br>
+_Las advertencias mostradas son principalmente la falta de descripcion de algunas imagenes y que algunos widgets eran inaccesibles por medio de un teclado para solucionar esto se agrego el atributo "focusable" asignandoles el valor de true_<br>
+## Test de accesibilidad
+Para las pruebas de accesibilidad se utilizo la herramienta de android lint y la aplicacion test de [accesibilidad](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=es&gl=US)<br>
+
+Utilizando la aplicacion dea accesibilidad encontramos los siguientes errores:
+* El radio del contraste del texto en algunos componentes era menor a 4.50:1
+* Algunos componentes no tenian una altura minima de 48dp
+* No todos los recyclerviews tenian descripcion
+* Los elementos que se listaban en la vista para asociar albums no podian ser diferenciados correctamente por la funcion de talkback
+[Informe de accesibilidad](https://uniandes-my.sharepoint.com/:p:/g/personal/b_gonzalezp_uniandes_edu_co/EQJ0_A413V5Aujj4QcS2gNgBK6t1j8BC_D0VRpUNFVuBig?e=n7a9Vl)
+
