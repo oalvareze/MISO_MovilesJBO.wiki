@@ -87,17 +87,70 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+</style>
+</head>
 
-ID | Funcionalidad | Nombre | Tipo | Descripción
+<body link="#0563C1" vlink="#954F72">
+
+
+
+ID | Funcionalidad | Nombre | Tipo | Descripcion
 -- | -- | -- | -- | --
-E2E01 | Listar-Detallar artista | Filtrar artista | Positiva | Se filtran los artistas por nombre, luego   se accede al detalle de un artista
-E2E02 | Listar artista | Listar artistas | Positiva | Se verifica se lista correctamente los artistas
-E2E03 | Buscar el nombre de un artista | Listar artista | Positiva | Se utiliza la barra de búsqueda para buscar a un artista determinado
-E2E04 | Detallar artista | Ver el detalla de un artista | Positiva | Se ve los detalle de un artista especifico
-E2E05 | Crear artista | Crear artista con campos vacíos | Negativa | Se intenta crear un artista con campos vacíos
-E2E06 | Crear artista | Crear artista con url invalida | Negativa | Se intenta crear un artista con una url no valida
-E2E07 | Crear artista | Crear artista con fecha invalida | Negativa | Se intenta crear un artista con fechas invalidas
-E2E08 | Crear artista | Crear artista | Positiva | Se crea un artista
+E2E01 | Listar-Detallar album | Filtrar albums | Positiva | Se filtran los albums por genero, luego   se accede al detalle de un album
+E2E02 | Listar coleccionista | Listar coleccionista | Positiva | Se verifica se lista correctamente los   coleccioniosta
+E2E03 | Buscar el nombre de un coleccionista | Listar coleccionista | Positiva | Se utiliza la barra de busqueda para   buscar a un coleccionista determinado
+E2E04 | Detallar coleccionista | Ver el detalla de un coleccionista | Positiva | Se ve los detalle de un coleccionista   especifico
+E2E05 | Detallar coleccionista | Ver el detalla de un coleccionista y   validar su artista favorito | Positiva | Se muestran cuales son los artistas   favorito de un coleccionista
+E2E06 | Detallar coleccionista | Ver el detalla de un coleccionista y   validar el precio de su album | Positiva | Se ve los albums de un coleccionista   especifico
+E2E07 | Crear album | Crear album con campos vacios | Negativa | Se intenta crear un album con campos   vacios
+E2E08 | Crear album | Crear Album con url invalida | Negativa | Se intenta crear un album con una url no   valida
+E2E09 | Crear album | Crear Album confecha invalida | Negativa | Se intenta crear un album con fechas   invalidas
+E2E10 | Crear album | Crear album | Positiva | Se crea un album
+E2E11 | Listar Artista | Listar artista | Positiva | Listar todos los artistas
+E2E12 | Detallar artista | Detallar artistas | Positiva | Ver los detalles de un artista especifico
+E2E13 | Asociar album | Asociar album con artista | Positiva | Actualizar album de un artista
+
+
+
+</body>
+
+</html>
 
 # Resultados
 ![image](https://user-images.githubusercontent.com/98716277/205514847-2b2c81ee-37fe-4074-9686-edac9d59eccc.png)
