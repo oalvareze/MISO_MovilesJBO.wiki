@@ -99,6 +99,9 @@ E2E06 | Crear artista | Crear artista con url invalida | Negativa | Se intenta c
 E2E07 | Crear artista | Crear artista con fecha invalida | Negativa | Se intenta crear un artista con fechas invalidas
 E2E08 | Crear artista | Crear artista | Positiva | Se crea un artista
 
+# Resultados
+![image](https://user-images.githubusercontent.com/98716277/205514847-2b2c81ee-37fe-4074-9686-edac9d59eccc.png)
+
 **Nota**: _Para la ejecución de las pruebas e2e se recomienda utilizar un dispositvo pixel 2  o con unas dimensiones mayores a H: 145.7 mm (5.74 in) W: 69.7 mm (2.74 in)  debido a que las pruebas de crear album pueden fallar_
 
 #### Pruebas con Monkeys
