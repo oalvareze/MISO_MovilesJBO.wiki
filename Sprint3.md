@@ -70,6 +70,7 @@ Para las imagenes:
 | ----------- | ----------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Integración | Funcional   | Automatización de APIs | Observar cómo interactúan las diferentes vistas de la aplicación entre sí, realizando pruebas e2e con la herramienta espresso                                |
 | Sistema | Caja Negra | pruebas aleatorias, GUI ripping| Observa como se comparta la aplicación con pruebas aleatorias utilizando la herramienta Monkeys|
+| Sistema | Caja Negra | |Validar que la aplicacion cumpla con los requerimientos de accesibilidad|
 
 ### Escenario de Pruebas
 #### E2E
