@@ -19,3 +19,6 @@
 # Semana 7
 * [21/11/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/Efa56n8ggjhLkNqp3cPfhXMBef-p9akDtrqbJznI_0WY4w?e=tHwHlW)
 * [26/11/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/EdPItCKTbVNHuPupx67We38B_PM7rADGJKI0llg-Cchkkg?e=oD8VBW)
+# Semana 8
+* [27/11/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/EaxGmJwfpcRKlv0COreLBQABT71MQhUOPH3cYwSvS2O_ew?e=NI5009)
+* [01/12/2022](https://uniandes-my.sharepoint.com/:b:/g/personal/b_gonzalezp_uniandes_edu_co/EXqcBWcVVIVJtnqHzOle1OABn8ooNNRmyxuIvtcjkeO3Og?e=FtMwDc)
