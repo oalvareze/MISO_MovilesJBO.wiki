@@ -170,7 +170,13 @@ https://user-images.githubusercontent.com/98661801/204109937-6e6cfaf8-d697-4974-
 [Ver prueba completa](https://uniandes-my.sharepoint.com/:i:/r/personal/js_riveraa1_uniandes_edu_co/Documents/Monkeys-Moviles/MonkeyShortExample.gif?csf=1&web=1&e=cNybSu)
 
 ____
-
+## Desempeño
+Se hacen 2 pruebas de desempeño una iniciando la aplicacion recien instalada y la otra abriendo la aplicacion por segunda vez. El dispositivo usado es un  samsung galaxy A50 para la grabacion de este perfilamiento se navega sobre todas las vistas posibles, se cargan 5 albums de la base de datos, y se actualizan los albums de un artista.
+![image](https://user-images.githubusercontent.com/98716277/205517472-aaa4cfaf-62d0-4431-b961-04fd66c1165d.png)
+_Grafica inciando la aplicacion por primera vez_ 
+![image](https://user-images.githubusercontent.com/98716277/205517790-4bd01d19-b3d9-48ff-ae8d-1fa1c92fa01a.png)
+_Grafica iniciando la aplicacion por segunda vez_
+Observamos que gracias al uso de tecnicas de cache la memoria del dispositivo el uso de memoria es menor porque las imagenes, los albums, los artistas y coleccionista se encontraban en cache
 ## Perfilamiento
 Realizamos revisión de micro mejoras para tratar de aumentar la calidad de la aplicación
 En la siguiente imagen podemos ver el nombre del _fragment_ _AlbumCollectorFragment_, este fragment fue llamado al validar los albumnes del coleccionista, al validar la herramienta Profile de Android Studio nos percatamos que este fragment nunca se destruye, al devolvernos por las diferentes vistas de la aplicación el fragment seguia apareciendo dentro de los procesos, consumiendo memoria y CPU sin necesidad
