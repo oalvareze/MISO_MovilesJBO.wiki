@@ -200,7 +200,7 @@ ____
 
 * La aplicación utiliza **señales o iconos** para favorecer a los usuarios daltónicos.
 * La aplicación utiliza en la mayoría de sus componentes un tamaño mayor al recomendado en la página de [android developers (48dp x 48dp)](https://developer.android.com/guide/topics/ui/accessibility/apps#large-controls).
-* Se implementa internacionalizacion para el idioma español e ingles
+* Se implementa internacionalizacion para el idioma español e ingles (Para cambiar de idioma se debe cambiar el idioma del dispostivo a español o ingles)
 
 * Se utiliza android lint para solucionar posibles problemas de accesibilidad
 ![image](https://user-images.githubusercontent.com/98716277/204924640-ed231818-597d-4a96-8afc-f882a71477a3.png)<br>
